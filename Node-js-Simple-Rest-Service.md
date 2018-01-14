@@ -1,5 +1,3 @@
-# Node js Simple Rest Service
-
 ## Installation
 
 1. Clone the repository: `git clone https://github.com/rahulgoyal2987/myrepo.git`
